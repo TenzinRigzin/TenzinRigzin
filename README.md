@@ -9,7 +9,7 @@
 ### Hi there! I'm Tenzin Rigzin 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=B.Tech+CSE+Student+%40+Christ+University;Exploring+Digital+Forensics+%26+Cybersecurity;Building+with+Embedded+Systems+%26+Edge+AI;Dual-university+with+Kyungpook+National+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=780&lines=B.Tech+CSE;Exploring+Digital+Forensics+%26+Cybersecurity;Building+with+Embedded+Systems+%26+Edge+AI;Kyungpook+National+University" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -28,8 +28,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Christ_University-B.Tech_CSE-5b21b6?style=for-the-badge" alt="Christ University" />
-<img src="https://img.shields.io/badge/Kyungpook_National_University-Dual_Degree-0ea5e9?style=for-the-badge" alt="KNU" />
+<img src="https://img.shields.io/badge/Kyungpook_National_University-0ea5e9?style=for-the-badge" alt="KNU" />
 <br/>
 <img src="https://img.shields.io/badge/Graduating-2028-a855f7?style=for-the-badge" alt="Graduating 2028" />
 <img src="https://img.shields.io/badge/At-Daegu, South Korea-ec4899?style=for-the-badge" alt="In South Korea" />
